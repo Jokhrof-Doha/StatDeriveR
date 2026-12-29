@@ -31,8 +31,8 @@ Suggests:
   knitr,
   rmarkdown
 RoxygenNote: 7.3.1
-URL: https://github.com/Jokhrof042/StatDeriveR
-BugReports: https://github.com/Jokhrof042/StatDeriveR/issues
+URL: https://github.com/Jokhrof-Doha/StatDeriveR
+BugReports: https://github.com/Jokhrof-Doha/StatDeriveR/issues
 '
 
 writeLines(description_content, "DESCRIPTION")

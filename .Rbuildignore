@@ -1,6 +1,6 @@
 ^.*\.Rproj$
 ^.*\.Rproj\.user$
 ^README\.md$
-^LICENSE.*$
+^LICENSE\.md$
 ^\.git.*
 
